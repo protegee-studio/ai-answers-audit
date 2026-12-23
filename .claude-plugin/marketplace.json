@@ -1,0 +1,14 @@
+{
+  "name": "protegee",
+  "description": "Free skills from Protegee Studio",
+  "owner": { "name": "Protegee Studio", "url": "https://protegee.studio" },
+  "plugins": [
+    {
+      "name": "ai-answers-audit",
+      "source": "./",
+      "description": "A free AI answers audit: the questions buyers ask ChatGPT and other engines, who gets recommended, what AI gets wrong, and what to fix.",
+      "license": "MIT",
+      "homepage": "https://github.com/protegee-studio/ai-answers-audit"
+    }
+  ]
+}

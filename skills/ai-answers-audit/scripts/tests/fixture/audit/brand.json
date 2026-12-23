@@ -1,0 +1,11 @@
+{
+  "brand": "Northbeam Forms",
+  "aliases": ["Northbeam"],
+  "domain": "https://www.northbeamforms.dev/",
+  "sells": "online forms and booking pages for local service businesses",
+  "not_confused_with": [{"name": "Northbeam Logistics", "domain": "northbeamfreight.com", "terms": ["freight", "shipping"]}],
+  "competitors": {
+    "Paperlane": {"domain": "https://paperlane.io", "aliases": ["Paperlane Forms"]},
+    "Inkpost": "inkpost.co.uk"
+  }
+}
